@@ -1,0 +1,96 @@
+{
+  "repo": "es-env",
+  "title": "ESENV",
+  "subtitle": "Know the runtime.",
+  "description": "A probe sphere interrogates an ordered field of host capabilities.",
+  "versions": {
+    "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
+    "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
+  },
+  "viewBox": [
+    0,
+    0,
+    1200,
+    400
+  ],
+  "duration": 8000,
+  "fps": 16,
+  "svgSha256": "a2155ba73e36a352fc203381159beaa2502c6b8bbe342ce4cd6ff47a7589c15f",
+  "stillSha256": "c7c1f29fb224dd78719e7effb6b6fe0753083c253bd0b068b79bd850ff3f5f18",
+  "sieveReport": {
+    "strategy": "dyadic",
+    "objective": "playback",
+    "width": 216,
+    "height": 156,
+    "columns": 216,
+    "rows": 156,
+    "cells": 33696,
+    "intervals": 128,
+    "sampleCount": 4346784,
+    "durationMs": 8000,
+    "fps": 16,
+    "bytes": 349689,
+    "staticCells": 31988,
+    "dynamicCells": 1708,
+    "changedCells": 4928,
+    "loopSeamCells": 0,
+    "cohorts": 829,
+    "tracks": 254,
+    "paths": 255,
+    "geometryCopies": 8901,
+    "selectionScore": 1390073,
+    "candidateBytes": {
+      "frames": 1450561,
+      "cohorts": 307460,
+      "intervals": 322891,
+      "dyadic": 349689,
+      "hybrid": 349689
+    },
+    "candidateMetrics": {
+      "frames": {
+        "bytes": 1450561,
+        "tracks": 1,
+        "paths": 2,
+        "geometryCopies": 51566,
+        "score": 5806340,
+        "peakVisibleTracks": 1
+      },
+      "cohorts": {
+        "bytes": 307460,
+        "tracks": 829,
+        "paths": 830,
+        "geometryCopies": 1708,
+        "score": 3703044
+      },
+      "intervals": {
+        "bytes": 322891,
+        "tracks": 871,
+        "paths": 872,
+        "geometryCopies": 2827,
+        "score": 3890507,
+        "peakVisibleTracks": 167
+      },
+      "dyadic": {
+        "bytes": 349689,
+        "tracks": 254,
+        "paths": 255,
+        "geometryCopies": 8901,
+        "score": 1390073,
+        "peakVisibleTracks": 7
+      },
+      "hybrid": {
+        "bytes": 349689,
+        "tracks": 254,
+        "paths": 255,
+        "geometryCopies": 8901,
+        "score": 1390073,
+        "peakVisibleTracks": 7
+      }
+    },
+    "skippedCandidates": [],
+    "skipReasons": {},
+    "frameError": "zero at sampled grid states",
+    "continuousError": "not certified"
+  },
+  "phasorReport": null
+}
