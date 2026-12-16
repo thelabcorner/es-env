@@ -2,7 +2,7 @@
   "repo": "es-env",
   "title": "ESENV",
   "subtitle": "Know the runtime.",
-  "description": "A probe sphere interrogates an ordered field of host capabilities.",
+  "description": "A capability probe examines the host and progressively records available features. The document remains unchanged throughout the query.",
   "versions": {
     "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
     "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
@@ -13,84 +13,134 @@
     1200,
     400
   ],
-  "duration": 8000,
+  "duration": 10000,
   "fps": 16,
-  "svgSha256": "a2155ba73e36a352fc203381159beaa2502c6b8bbe342ce4cd6ff47a7589c15f",
-  "stillSha256": "c7c1f29fb224dd78719e7effb6b6fe0753083c253bd0b068b79bd850ff3f5f18",
+  "svgSha256": "4be123e7fbf197e4c5bb90044cdccbc7e703c87226b73854f8370503cfe35295",
+  "stillSha256": "5350d96a8912168eca1a3268f584b7b09087323b0b067dd4b45c58f1d4abdb7a",
   "sieveReport": {
-    "strategy": "dyadic",
+    "strategy": "static",
     "objective": "playback",
-    "width": 216,
-    "height": 156,
-    "columns": 216,
-    "rows": 156,
-    "cells": 33696,
-    "intervals": 128,
-    "sampleCount": 4346784,
-    "durationMs": 8000,
+    "width": 320,
+    "height": 224,
+    "columns": 320,
+    "rows": 224,
+    "cells": 71680,
+    "intervals": 160,
+    "sampleCount": 11540480,
+    "durationMs": 10000,
     "fps": 16,
-    "bytes": 349689,
-    "staticCells": 31988,
-    "dynamicCells": 1708,
-    "changedCells": 4928,
+    "bytes": 229816,
+    "staticCells": 71680,
+    "dynamicCells": 0,
+    "changedCells": 0,
     "loopSeamCells": 0,
-    "cohorts": 829,
-    "tracks": 254,
-    "paths": 255,
-    "geometryCopies": 8901,
-    "selectionScore": 1390073,
-    "candidateBytes": {
-      "frames": 1450561,
-      "cohorts": 307460,
-      "intervals": 322891,
-      "dyadic": 349689,
-      "hybrid": 349689
-    },
-    "candidateMetrics": {
-      "frames": {
-        "bytes": 1450561,
-        "tracks": 1,
-        "paths": 2,
-        "geometryCopies": 51566,
-        "score": 5806340,
-        "peakVisibleTracks": 1
-      },
-      "cohorts": {
-        "bytes": 307460,
-        "tracks": 829,
-        "paths": 830,
-        "geometryCopies": 1708,
-        "score": 3703044
-      },
-      "intervals": {
-        "bytes": 322891,
-        "tracks": 871,
-        "paths": 872,
-        "geometryCopies": 2827,
-        "score": 3890507,
-        "peakVisibleTracks": 167
-      },
-      "dyadic": {
-        "bytes": 349689,
-        "tracks": 254,
-        "paths": 255,
-        "geometryCopies": 8901,
-        "score": 1390073,
-        "peakVisibleTracks": 7
-      },
-      "hybrid": {
-        "bytes": 349689,
-        "tracks": 254,
-        "paths": 255,
-        "geometryCopies": 8901,
-        "score": 1390073,
-        "peakVisibleTracks": 7
-      }
-    },
+    "cohorts": 0,
+    "tracks": 0,
+    "paths": 1,
+    "geometryCopies": 0,
+    "selectionScore": 229816,
+    "candidateBytes": {},
+    "candidateMetrics": {},
     "skippedCandidates": [],
     "skipReasons": {},
     "frameError": "zero at sampled grid states",
     "continuousError": "not certified"
   },
-  "phasorReport": null
+  "phasorReport": {
+    "status": "exact",
+    "guarantee": "structural-under-preconditions-not-browser-certified",
+    "effects": [
+      {
+        "target": "story-motion-1",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "width",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      }
+    ],
+    "bytes": 2547
+  },
+  "design": {
+    "revision": 4,
+    "language": "NCM Illustrator-inspired semantic workflow",
+    "conceptualNotProtocolTrace": true,
+    "semanticDescription": "A capability probe examines the host and progressively records available features. The document remains unchanged throughout the query.",
+    "artboard": [
+      320,
+      224
+    ],
+    "visibleText": "title and subtitle only",
+    "timeline": {
+      "in": [
+        0.04,
+        0.12
+      ],
+      "out": [
+        0.58,
+        0.72
+      ],
+      "event": [
+        0.12,
+        0.58
+      ],
+      "result": [
+        0.6,
+        0.79
+      ]
+    },
+    "proof": {
+      "invariant": "artwork geometry unchanged; checks are illustrative capabilities"
+    },
+    "stillPhase": 0.6375,
+    "cellPitch": 1
+  }
 }
