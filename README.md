@@ -368,3 +368,7 @@ GPL-3.0-or-later. See [LICENSE](LICENSE).
 ---
 
 <p align="center"><small>ESENV: ExtendScript Environment. Evidence-oriented host and capability facts without hidden probing.</small></p>
+
+### ESPACK composition
+
+Version 0.1.1 adds a pure-JSX ESPACK 0.5.1 manifest and composed bundle without changing the runtime algorithms. Build from a pinned Git source checkout with npm ci, npm run compose, and npm run compose:test. The composition contract registers exact facade bytes and deduplicates repeated evaluation. The standalone artifact keeps its original reload semantics.
